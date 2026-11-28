@@ -1,4 +1,4 @@
-# pyenv-win-msys2
+# pyenv-win-msys2-setup
 
 Get [pyenv-win](https://github.com/pyenv-win/pyenv-win) working in MSYS2 shells (CLANG64, MINGW64, etc.).
 
